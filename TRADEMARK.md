@@ -26,6 +26,8 @@ The design files in this repository (including but not limited to schematics, PC
 ## 4. Third-Party Marks
 The Gamma PCB artwork also contains a third-party PCB manufacturer's logo, which is not ours to license. The open-source licenses do not grant any right to it either. Remove it before manufacturing a derivative or commercial product unless you have the owner's permission.
 
+The OSHWA certification mark in `docs/images/` belongs to the Open Source Hardware Association. It is shown because this project is certified (UID NL000037). The open-source licenses grant no right to it, and a derivative is not covered by this certification.
+
 ## Summary
 * **Code/Design:** Open for everyone (under CERN-OHL-S-2.0 / GPL-3.0-only).
 * **Name/Brand:** Reserved for Meticulous Technologies.

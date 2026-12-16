@@ -16,4 +16,7 @@ This repository contains "dual-licensed" material.
    The documentation and images located in the "docs/" directory (except
    "docs/schematics/", see 1.) are 
    licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+   Exception: the OSHWA certification mark
+   (docs/images/oshwa-certification-mark-NL000037.png) belongs to the
+   Open Source Hardware Association and is not covered by this licence.
    > Full text: http://creativecommons.org/licenses/by-sa/4.0/

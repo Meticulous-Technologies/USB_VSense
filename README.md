@@ -6,9 +6,24 @@ VBUS, GND, USB 2.0 data (D+/D−), CC and SBU pass straight through. The SuperSp
 
 ![USB VSense plugged into a laptop's USB-C port, with the 20 V LED lit](docs/images/usb-vsense-laptop.jpg)
 
-- **Buy one:** [Crowd Supply](https://www.crowdsupply.com/meticulous-technologies/usb-vsense) or [Mouser](https://mou.sr/4jCpoek) (Mouser part number 392-USB-VSENSE).
+<table>
+<tr>
+<td>
+
+**Buy one**
+
+- [Crowd Supply](https://www.crowdsupply.com/meticulous-technologies/usb-vsense)
+- [Mouser](https://mou.sr/4jCpoek) (Mouser part number 392-USB-VSENSE)
+
+</td>
+<td width="200"><img src="docs/images/usb-vsense-packaging.jpg" alt="USB VSense packaging: sealed bag with the multilingual product safety guide" width="180"></td>
+</tr>
+</table>
+
 - Designed and made by **Meticulous Technologies**, Eindhoven, NL.
 - OSHWA-certified open-source hardware, UID [NL000037](https://certification.oshwa.org/nl000037.html).
+
+  <a href="https://certification.oshwa.org/nl000037.html"><img src="docs/images/oshwa-certification-mark-NL000037.png" alt="OSHWA certification mark, UID NL000037" width="240"></a>
 
 ## Reading the LEDs
 
@@ -121,7 +136,7 @@ The firmware is short and well commented. To change the thresholds or blink rate
 | Schematic PDFs (`docs/schematics/`) | [CERN-OHL-S-2.0](hardware/LICENSE_HARDWARE.txt) |
 | Other documentation and photos (`docs/`, including `docs/images/`) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 
-See [NOTICE](NOTICE) for the source location. The names "Meticulous Technologies" and "USB VSense" and the logos are not covered by these licences; see [TRADEMARK.md](TRADEMARK.md).
+See [NOTICE](NOTICE) for the source location. The names "Meticulous Technologies" and "USB VSense" and the logos are not covered by these licences; see [TRADEMARK.md](TRADEMARK.md). The OSHWA certification mark (`docs/images/oshwa-certification-mark-NL000037.png`) belongs to the Open Source Hardware Association and is not covered by these licences either.
 
 ## Contact
 
