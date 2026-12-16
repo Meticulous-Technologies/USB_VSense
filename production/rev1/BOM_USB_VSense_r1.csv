@@ -11,7 +11,7 @@
 10,D6,1,Yes,Main PCBA (board 4/7),LED BLUE,"LED, blue, 0603",LED_0603_1608Metric,Kingbright,APT1608LVBC/D,,28 V indicator
 11,D7,1,Yes,Main PCBA (board 4/7),LED_Dual_KAAK,"LED, bi-colour blue + hyper red, 2.0 x 1.25 mm",LED_Kingbright_APHBM2012_2x1.25mm,Kingbright,APHBM2012LVBDSEKJ3C,,36 V indicator. Polarity mark goes to the A (anode) marking on the PCB
 12,D8,1,Yes,Main PCBA (board 4/7),LED WHITE,"LED, white, 0603",LED_0603_1608Metric,ams OSRAM,LW Q38E-Q1OO-3K6L-1-5-R18,,48 V indicator
-13,D10,1,Yes,Main PCBA (board 4/7),BAT54C,"Schottky diode pair, common cathode, SOT-23",SOT-23,UMW,BAT54C,Any BAT54C (SOT-23),Clamps both ADC inputs to VCC
+13,D10,1,Yes,Main PCBA (board 4/7),BAT54C,"Schottky diode pair, common cathode, SOT-23",SOT-23,Diotec Semiconductor,BAT54C,"UMW BAT54C; any BAT54C (SOT-23)",Clamps both ADC inputs to VCC
 14,J1,1,Yes,Main PCBA (board 4/7),USB_C_Receptacle,"USB Type-C receptacle, USB 2.0, 16 pin",USB_C_Receptacle_JAE_DX07S016JA1R1500,JAE Electronics,DX07S016JA1R1500,,
 15,P1,1,Yes,Main PCBA (board 4/7),USB_C_Plug,USB Type-C plug,USB_C_Plug_JAE_DX07P024AJ5,JAE Electronics,DX07P024AJ5R1500,,Alignment is critical. Keep the pick-and-place cap on during assembly. Solder the shield to the PCB tabs
 16,J2,1,No (DNP),Main PCBA (board 4/7),UPDI,"UPDI programming connection, 4 plated holes",Conn_AVR_UPDI,,,,"Not fitted. 1 = n.c., 2 = VCC, 3 = GND, 4 = UPDI"
