@@ -16,14 +16,14 @@ VBUS, GND, USB 2.0 data (D+/D−), CC and SBU pass straight through. The SuperSp
 - [Mouser](https://mou.sr/4jCpoek) (Mouser part number 392-USB-VSENSE)
 
 </td>
-<td width="200"><img src="docs/images/usb-vsense-packaging.jpg" alt="USB VSense packaging: sealed bag with the multilingual product safety guide" width="180"></td>
+<td width="380"><img src="docs/images/usb-vsense-packaging.jpg" alt="USB VSense packaging: sealed bag with the multilingual product safety guide" width="360"></td>
 </tr>
 </table>
 
 - Designed and made by **Meticulous Technologies**, Eindhoven, NL.
 - OSHWA-certified open-source hardware, UID [NL000037](https://certification.oshwa.org/nl000037.html).
 
-  <a href="https://certification.oshwa.org/nl000037.html"><img src="docs/images/oshwa-certification-mark-NL000037.png" alt="OSHWA certification mark, UID NL000037" width="240"></a>
+  <a href="https://certification.oshwa.org/nl000037.html"><img src="docs/images/oshwa-certification-mark-NL000037.png" alt="OSHWA certification mark, UID NL000037" width="500"></a>
 
 ## Reading the LEDs
 
